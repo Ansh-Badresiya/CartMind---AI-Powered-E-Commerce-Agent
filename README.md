@@ -228,7 +228,6 @@ tests/
 | RAG retrieval | ChromaDB 1.5.9 (separate container) + OpenAI embeddings (text-embedding-3-small) |
 | Data validation | Pydantic |
 | State persistence | LangGraph SQLite checkpointer (+ InMemorySaver for tests) |
-| Linting & formatting | ruff |
 | Containerization | Docker + docker-compose |
 | Package management | uv |
 
@@ -266,8 +265,6 @@ make inspect-embeddings same, plus a preview of each stored vector
 make down               stop services
 make logs               tail logs
 make test               run tests locally
-make lint               ruff check
-make format             ruff format
 make build              rebuild Docker image
 ```
 
@@ -328,7 +325,3 @@ curl -X POST http://localhost:8000/chat \
 ```
 
 Or use `api-requests.http` with IntelliJ HTTP Client or `npx httpyac api-requests.http --env dev`.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
